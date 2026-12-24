@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khasan Khodjaev | Software Engineering student</title>
+<meta name="description" content="Khasan Khodjaev, Software Engineering student at Sungkyunkwan University. AI/LLM systems and game dialogue tools. Seeking a summer 2027 internship.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khasan Khodjaev | Software Engineering student">
+<meta property="og:description" content="Khasan Khodjaev, Software Engineering student at Sungkyunkwan University. AI/LLM systems and game dialogue tools. Seeking a summer 2027 internship.">
+<meta property="og:url" content="https://cd-portfolio.github.io/">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#hero">Khasan Khodjaev</a>
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu"><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#internship">Internship</a></li><li><a href="#contact">Contact</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+  <div id="hero" class="wrap hero">
+    <div>
+      <h1>Khasan Khodjaev</h1>
+      <p class="role">Software Engineering student at Sungkyunkwan University</p>
+      <p>I focus on AI/LLM systems and game dialogue tools.</p>
+      <p class="actions">
+        <a class="button" href="#projects">Projects</a>
+        <a href="https://github.com/CD-Portfolio">GitHub</a>
+        <a href="https://www.linkedin.com/in/khodjaev-khasan/">LinkedIn</a>
+        <a href="mailto:mikhail.kalepnaz@gmail.com">Email</a>
+      </p>
+    </div>
+    <div class="frame">
+      <span aria-hidden="true">KK</span>
+      <img src="photo.jpg" alt="Khasan Khodjaev" width="800" height="1000">
+    </div>
+  </div>
+
+  <section id="about" class="wrap block" aria-labelledby="about-h">
+    <header><h2 id="about-h">About</h2><p class="intro">The person behind the dialogue lines.</p></header>
+    <div class="prose">
+      <p>I’m a third-year Software Engineering student at Sungkyunkwan University (SKKU) in South Korea, expecting to graduate in summer 2028.</p>
+      <p>I’m interested in AI and LLM systems, multi-agent systems, and persistent memory for AI-driven game worlds: how a character can keep track of what happened and act on it later. I work mainly with Python and Kotlin.</p>
+      <p>I’m based in South Korea, learning Slovak, and open to internships in Slovakia, Czechia, Austria and South Korea.</p>
+    </div>
+  </section>
+
+  <section id="projects" class="wrap block" aria-labelledby="projects-h">
+    <header><h2 id="projects-h">Projects</h2><p class="intro">Three tools that form a dialogue toolchain and connect through a shared dialogue format.</p></header>
+    <div class="stack">
+    <ol class="steps">
+      <li>Visualise the branching with the Dialogue Tree Visualizer.</li>
+      <li>Translate the lines with the Dialogue Localisation Tool.</li>
+      <li>Check the files with the Dialogue QA Evaluator before release.</li>
+    </ol><article class="card" id="p1">
+      <div class="inner">
+        <h3>Dialogue Tree Visualizer</h3>
+        <dl>
+          <dt>Problem</dt><dd>Branching conversations are hard to follow as a flat list of lines.</dd>
+          <dt>What it does</dt><dd>Visualises branching game dialogue trees.</dd>
+          <dt>Tech</dt><dd>Python</dd>
+          <dt>Status</dt><dd>Public repository</dd>
+        </dl>
+        <a href="https://github.com/CD-Portfolio/Dialogue-Tree-Visualizer">View Dialogue Tree Visualizer on GitHub</a>
+      </div>
+    </article><article class="card" id="p2">
+      <div class="inner">
+        <h3>Dialogue Localisation Tool</h3>
+        <dl>
+          <dt>Problem</dt><dd>Game dialogue has to be translated line by line for new audiences.</dd>
+          <dt>What it does</dt><dd>Helps translate game dialogue lines, through a graphical interface or the command line.</dd>
+          <dt>Tech</dt><dd>Python, GUI, CLI</dd>
+          <dt>Status</dt><dd>Public repository</dd>
+        </dl>
+        <a href="https://github.com/CD-Portfolio/Dialogue-Localisation-Tool">View Dialogue Localisation Tool on GitHub</a>
+      </div>
+    </article><article class="card" id="p3">
+      <div class="inner">
+        <h3>Dialogue QA Evaluator</h3>
+        <dl>
+          <dt>Problem</dt><dd>Lost variables, duplicate IDs and empty lines can slip into a release.</dd>
+          <dt>What it does</dt><dd>Runs rule-based checks on JSON and CSV files and writes Markdown or JSON reports. A local LLM review through Ollama is optional.</dd>
+          <dt>Tech</dt><dd>Python 3.10+, pytest, Ollama (optional)</dd>
+          <dt>Status</dt><dd>28 tests, no runtime dependencies</dd>
+          <dt>Sample result</dt><dd>9 entries, 5 errors and 4 warnings, on an example file with planted errors</dd>
+        </dl>
+        <a href="https://github.com/CD-Portfolio/dialogue-qa-evaluator">View Dialogue QA Evaluator on GitHub</a>
+      </div>
+    </article></div>
+  </section>
+
+  <section id="skills" class="wrap block" aria-labelledby="skills-h">
+    <header><h2 id="skills-h">Skills</h2><p class="intro">Technical and spoken languages.</p></header>
+    <div class="grid"><div class="panel"><h3>Programming</h3><ul class="tags"><li>Python</li><li>Kotlin</li><li>SQL</li></ul></div><div class="panel"><h3>AI and ML</h3><ul class="tags"><li>Machine Learning</li><li>LLM systems</li><li>Local LLMs with Ollama</li></ul></div><div class="panel"><h3>Tools</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Linux</li></ul></div><div class="panel"><h3>Spoken languages</h3><ul class="tags"><li>Russian: native</li><li>English: professional</li><li>Slovak: elementary</li></ul></div></div>
+  </section>
+
+  <section id="education" class="wrap block" aria-labelledby="education-h">
+    <header><h2 id="education-h">Education</h2><p class="intro">Sungkyunkwan University, South Korea.</p></header>
+    <div>
+      <h3>Bachelor’s in Software Engineering</h3>
+      <p>Third year, expected graduation 2028.</p>
+      <div class="panel"><h3>Relevant coursework</h3><ul class="tags"><li>Generative AI</li><li>Introduction to Artificial Intelligence</li><li>Multimedia</li><li>Technical Writing</li><li>Programming Languages</li><li>System Programming</li></ul></div>
+    </div>
+  </section>
+
+  <section id="internship" class="wrap block" aria-labelledby="internship-h">
+    <header><h2 id="internship-h">Internship</h2><p class="intro">What I’m looking for next.</p></header>
+    <div class="card inner">
+      <p class="lead">A full-time internship from June to August 2027, 2–3 months.</p>
+      <dl>
+        <dt>Where</dt><dd>Slovakia, Czechia, Austria or South Korea</dd>
+        <dt>Areas</dt><dd>AI/LLM, game tools, research labs or software engineering</dd>
+        <dt>What I bring</dt><dd>Python, a strong interest in LLMs, a portfolio of dialogue tools, and I learn quickly</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap block" aria-labelledby="contact-h">
+    <header><h2 id="contact-h">Contact</h2><p class="intro">For internship and research enquiries.</p></header>
+    <div>
+      <p><a class="button" href="mailto:mikhail.kalepnaz@gmail.com">mikhail.kalepnaz@gmail.com</a></p>
+      <p class="actions"><a href="https://www.linkedin.com/in/khodjaev-khasan/">LinkedIn</a><a href="https://github.com/CD-Portfolio">GitHub</a></p>
+    </div>
+  </section>
+
+</main>
+<footer class="wrap">
+  <p>© <span id="year">2026</span> Khasan Khodjaev. Hosted on GitHub Pages.</p>
+</footer>
+</body>
+</html>
