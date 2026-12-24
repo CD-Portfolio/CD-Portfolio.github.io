@@ -50,7 +50,7 @@
   </section>
 
   <section id="projects" class="wrap block" aria-labelledby="projects-h">
-    <header><h2 id="projects-h">Projects</h2><p class="intro">Three tools that form a dialogue toolchain and connect through a shared dialogue format.</p></header>
+    <header><h2 id="projects-h">Projects</h2><p class="intro">Three tools that form a dialogue toolchain and the QA Evaluator reads files from both the Visualizer and the Localisation Tool.</p></header>
     <div class="stack">
     <ol class="steps">
       <li>Visualise the branching with the Dialogue Tree Visualizer.</li>
@@ -84,8 +84,8 @@
         <dl>
           <dt>Problem</dt><dd>Lost variables, duplicate IDs and empty lines can slip into a release.</dd>
           <dt>What it does</dt><dd>Runs rule-based checks on JSON and CSV files and writes Markdown or JSON reports. A local LLM review through Ollama is optional.</dd>
-          <dt>Tech</dt><dd>Python 3.10+, pytest, Ollama (optional)</dd>
-          <dt>Status</dt><dd>28 tests, no runtime dependencies</dd>
+          <dt>Tech</dt><dd>Python 3.10+, pytest, local web interface, Ollama (optional)</dd>
+          <dt>Status</dt><dd>83 tests, no runtime dependencies</dd>
           <dt>Sample result</dt><dd>9 entries, 5 errors and 4 warnings, on an example file with planted errors</dd>
         </dl>
         <a href="https://github.com/CD-Portfolio/dialogue-qa-evaluator">View Dialogue QA Evaluator on GitHub</a>
